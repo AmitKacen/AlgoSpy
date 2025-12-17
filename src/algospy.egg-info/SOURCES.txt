@@ -1,0 +1,10 @@
+README.md
+setup.py
+src/algospy/__init__.py
+src/algospy/core.py
+src/algospy/serializer.py
+src/algospy/tracer.py
+src/algospy.egg-info/PKG-INFO
+src/algospy.egg-info/SOURCES.txt
+src/algospy.egg-info/dependency_links.txt
+src/algospy.egg-info/top_level.txt
